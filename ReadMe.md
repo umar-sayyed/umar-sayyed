@@ -6,7 +6,7 @@
 
 
 # 🌐 Connect with me:
-<a href="mailto:your-email@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="40" height="40"/></a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:contact.umarsayyed@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="40" height="40"/></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/umar-sayyed-445b95394/"><img src="https://skillicons.dev/icons?i=linkedin" width="40"/></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.instagram.com/sayyed__umar__/"><img src="https://skillicons.dev/icons?i=instagram" width="40"/></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.kaggle.com/umarsayyed522"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg" width="40" height="40"/></a>
